@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1040717537302",
+    "project_id": "bmi-calculator-c44ad",
+    "storage_bucket": "bmi-calculator-c44ad.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1040717537302:android:a159423be56aeb8fe6d537",
+        "android_client_info": {
+          "package_name": "com.darulasar.bmi_calc"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCQw0sMTQknGMQBzd29phpzY4cNAW429RU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

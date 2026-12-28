@@ -1,0 +1,45 @@
+Name
+BMI Calculator: Weight Log
+
+Subtitle
+Meals, hydration and activity
+
+Promotional text
+See your latest weight, BMI and daily habits together. Set reminders, follow your progress on charts and save a PDF summary when you need it.
+
+Keywords
+body,mass,index,calories,nutrition,food,diary,water,steps,workout,measurements,macros,goals
+
+Description
+Start with your height and weight. BMI Calculator shows your result on a visual scale and keeps a history of your measurements. When you want to understand a change, open Insights and compare the days you recorded.
+
+A daily overview
+Check your weight trend, meals, water and steps in one place. Log a glass of water, record a walk or add a meal from your personal food list. You choose which habits to follow.
+
+Weight and body measurements
+• Calculate BMI using metric or imperial units.
+• Set a goal to maintain, gain or lose weight.
+• Record waist, chest, hip, arm and thigh measurements.
+• Review and correct previous entries.
+
+Food, water and movement
+• Enter portions, calories, protein, carbohydrates and fat.
+• Estimate resting and daily energy expenditure from your measurements and activity level.
+• Set a water goal and watch the indicator fill with each drink.
+• Enter steps and workouts manually, including duration, distance and calories.
+
+Your diary, your schedule
+Choose reminders for weight, water, meals and activity. Switch between light and dark themes and choose from 11 languages. Daily tracking works offline without an account.
+
+Your records stay in local app storage. Create a backup to move your diary to another device, or export a PDF report for 7, 30, 90 or 365 days. The app does not encrypt exported files. Store them privately and share them only with people you trust.
+
+BMI is a screening measure. Adult categories are shown only when you enter an age of 20 or older within the supported range. Energy estimates are approximate. This app is for general wellness and does not diagnose or treat medical conditions. Consult a healthcare professional before making medical decisions.
+
+Support URL
+https://bmi-calculator-c44ad.web.app/support/en
+
+Privacy Policy URL
+https://bmi-calculator-c44ad.web.app/privacy/en
+
+Copyright
+2026 Sadid Idibekov
