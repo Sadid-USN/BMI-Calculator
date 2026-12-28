@@ -1,5 +1,4 @@
-import 'package:hexcolor/hexcolor.dart';
-import 'package:flutter/material.dart';
+import 'core/theme/roadmap_theme.dart';
 
-final Color screenColor = HexColor('#5b5b5b');
-final Color accentHexcolor = HexColor('#FCC91C');
+const screenColor = RoadmapTheme.night;
+const accentHexcolor = RoadmapTheme.blue;

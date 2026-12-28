@@ -1,0 +1,14 @@
+No sign-in, purchases, special hardware or test account are required. All features can be reviewed with manually entered sample data.
+
+1. Tap Get started. Enter a height of 175 cm, a weight of 72 kg and age 30. Age is optional. The BMI result omits adult categories without a qualifying age.
+2. Open the BMI calculator from Home. BMI is calculated as weight in kilograms divided by squared height in meters. The adult thresholds follow CDC definitions. Energy estimates use the Mifflin–St Jeor equation and the activity factor selected by the user.
+3. Tap the cards on Home or the central plus button to enter records. Steps, exercise and food information are entered manually. There is no HealthKit integration.
+4. Open Profile to manage optional local reminders. Denying notification access does not block the diary.
+5. Profile > Data & privacy contains the privacy policy, backup, restore, PDF export and deletion. Restoring replaces current data after confirmation. Reports and backups are shared only through the system share sheet at the user's request.
+6. Profile > Support opens the developer contact page.
+
+The diary runs locally without an account. The app uses Firebase Core without Analytics or Crashlytics. It does not upload the diary to Firebase. Sample data in store screenshots is illustrative. A fresh installation starts with an empty diary.
+
+References
+https://www.cdc.gov/bmi/adult-calculator/bmi-categories.html
+https://pubmed.ncbi.nlm.nih.gov/2305711/
